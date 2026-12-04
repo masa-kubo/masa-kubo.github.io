@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>新エネ住宅設備サポート｜太陽光・蓄電池・エコキュート・EV充電</title>
+<meta name="description" content="太陽光発電の修理・メンテナンス17年。蓄電池・エコキュート・EV充電のご相談も承ります。">
+<style>
+:root{
+  --bg:#f7f9f7; --card:#ffffff; --ink:#1d2a24; --sub:#4f5f57; --line:#dde5df;
+  --main:#1f7a4d; --main-ink:#ffffff; --accent:#f2a516; --line-green:#06c755;
+  --soft:#e8f3ec;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#121815; --card:#1b231f; --ink:#e8efe9; --sub:#a9b8af; --line:#2c3832;
+    --main:#3aa874; --main-ink:#0d1410; --soft:#1f2e26;
+  }
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font-family:"Hiragino Kaku Gothic ProN","Hiragino Sans","Noto Sans JP",Meiryo,sans-serif;
+  font-size:17px;line-height:1.8}
+a{color:var(--main)}
+.wrap{max-width:880px;margin:0 auto;padding:0 16px}
+header.top{background:var(--card);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:10}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;height:56px}
+.logo{font-weight:700;font-size:17px;color:var(--ink);text-decoration:none;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.logo small{display:block;font-size:11px;font-weight:400;color:var(--sub);line-height:1.2}
+.top-tel{flex:none;background:var(--main);color:var(--main-ink);text-decoration:none;font-weight:700;
+  padding:6px 12px;border-radius:999px;font-size:15px}
+.hero{background:linear-gradient(160deg,var(--soft),var(--bg));padding:40px 0 32px}
+.hero .badge{display:inline-block;background:var(--accent);color:#2a1d00;font-weight:700;font-size:14px;
+  padding:2px 12px;border-radius:999px}
+.hero h1{font-size:24px;line-height:1.45;margin:12px 0 8px}
+.hero p{color:var(--sub);margin:0 0 20px}
+.btns{display:grid;gap:10px}
+@media(min-width:560px){.btns{grid-template-columns:1fr 1fr}}
+.btn{display:flex;align-items:center;justify-content:center;gap:8px;min-height:56px;border-radius:12px;
+  font-weight:700;font-size:18px;text-decoration:none;border:2px solid transparent;text-align:center;padding:8px 12px}
+.btn.tel{background:var(--main);color:var(--main-ink)}
+.btn.line{background:var(--line-green);color:#fff}
+.btn.ghost{background:var(--card);color:var(--main);border-color:var(--main)}
+.btn.todo{background:var(--card);color:var(--sub);border:2px dashed var(--line);cursor:default}
+.btn small{display:block;font-size:12px;font-weight:400}
+section{scroll-margin-top:60px;padding:36px 0;border-top:1px solid var(--line)}
+section h2{font-size:22px;margin:0 0 16px;display:flex;align-items:center;gap:10px}
+section h2::before{content:"";width:6px;height:24px;background:var(--main);border-radius:3px}
+.cards{display:grid;gap:12px}
+@media(min-width:560px){.cards{grid-template-columns:1fr 1fr}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px}
+.card h3{margin:0 0 4px;font-size:18px}
+.card p{margin:0;color:var(--sub);font-size:15px}
+.icon{font-size:26px;line-height:1}
+.app{display:grid;gap:16px;align-items:center}
+@media(min-width:640px){.app{grid-template-columns:1.3fr 1fr}}
+.app ul{margin:8px 0 0;padding-left:1.2em;color:var(--sub);font-size:15px}
+.shot{background:var(--card);border:1px solid var(--line);border-radius:28px;padding:10px;max-width:240px;margin:0 auto}
+.shot img{display:block;width:100%;border-radius:20px}
+.note{font-size:13px;color:var(--sub)}
+.todo-tag{display:inline-block;font-size:12px;background:#fff3cd;color:#6b4d00;border-radius:6px;padding:0 6px;margin-left:4px}
+table.info{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;font-size:15px}
+table.info th,table.info td{padding:12px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+table.info th{width:32%;color:var(--sub);font-weight:400;background:var(--soft)}
+table.info tr:last-child th,table.info tr:last-child td{border-bottom:none}
+.contact-list{display:grid;gap:10px}
+footer{padding:24px 0 40px;border-top:1px solid var(--line);font-size:13px;color:var(--sub);text-align:center}
+footer a{margin:0 8px}
+</style>
+</head>
+<body>
+
+<!--
+  ★ 会社名・屋号の差し替え（「オフワット」に変える時）
+  下の SITE の中の文字を書きかえるだけで、ページ中の名前がまとめて変わります。
+  （<title> と description の2か所だけは、上の <head> の中を直接書きかえてください）
+  ★ 「準備中」のリンクは、URLが決まったら SITE の中に入れてください。空のままなら「準備中」と表示されます。
+-->
+<script>
+const SITE = {
+  brand:      "新エネ住宅設備サポート",            // 屋号（将来：オフワット など）
+  company:    "株式会社新エネルギー整備事業センター", // 正式な会社名
+  tel:        "0952-37-8400",
+  lineId:     "@982kzlqs",
+  mail:       "solar-maintenance@ark.ocn.ne.jp",
+  address:    "〒845-0033 佐賀県小城市三日月町樋口82-5", // 事務所のみ。自宅住所は入れない
+  appStoreUrl:"",   // アプリ公開後に App Store のURLを入れる
+  partnerUrl: "",   // 業者さん募集ページのURLを入れる
+  privacyUrl: "https://sites.google.com/view/ouchi-energy-shindan"
+};
+</script>
+
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="#"><small>太陽光・蓄電池・エコキュート・EV充電</small><span data-k="brand">新エネ住宅設備サポート</span></a>
+    <a class="top-tel" href="tel:0952378400" data-href="tel">☎ 電話</a>
+  </div>
+</header>
+
+<main>
+<div class="hero">
+  <div class="wrap">
+    <span class="badge">太陽光の修理・点検 17年</span>
+    <h1>おうちのエネルギーの「困った」をご相談ください。</h1>
+    <p>「発電していない気がする」「お湯がぬるい」「卒FITのあと、どうしたらいい？」──まずはお気軽にお問い合わせください。</p>
+    <div class="btns">
+      <a class="btn tel" href="tel:0952378400" data-href="tel">☎ <span data-k="tel">0952-37-8400</span></a>
+      <a class="btn line" href="https://line.me/R/ti/p/@982kzlqs" data-href="line" target="_blank" rel="noopener">LINEで相談する</a>
+    </div>
+  </div>
+</div>
+
+<section id="service">
+  <div class="wrap">
+    <h2>できること</h2>
+    <div class="cards">
+      <div class="card"><div class="icon">☀️</div><h3>太陽光発電</h3><p>発電しない・エラー表示が出た時の点検と修理。パワーコンディショナーの交換、撤去のご相談も。</p></div>
+      <div class="card"><div class="icon">🔋</div><h3>蓄電池</h3><p>卒FIT後の使い方や、機種選びのご相談。価格はご自宅の条件に合わせて、お見積もりでご案内します。</p></div>
+      <div class="card"><div class="icon">♨️</div><h3>エコキュート</h3><p>お湯が出ない・ぬるい・勢いが弱い時の点検。井戸水をお使いの方の水質検査も。</p></div>
+      <div class="card"><div class="icon">🚗</div><h3>EV充電</h3><p>電気自動車をご自宅で充電するための200Vコンセント工事のご相談。</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="app">
+  <div class="wrap">
+    <h2>アプリ「おうちのエネルギー診断」</h2>
+    <div class="app">
+      <div>
+        <p>かんたんな質問に答えるだけで、今の状態を整理できる無料のiPhoneアプリです。ログインや会員登録はいりません。</p>
+        <ul>
+          <li>太陽光かんたん診断</li>
+          <li>エコキュート診断</li>
+          <li>卒FIT蓄電池シミュレーター</li>
+          <li>EV・自宅充電シミュレーター</li>
+        </ul>
+        <p>結果は、そのままLINE・電話・メールでご相談いただけます。</p>
+        <div class="btns" style="grid-template-columns:1fr">
+          <a class="btn todo" data-href="appStore" aria-disabled="true">App Storeで見る<small>準備中（近日公開）</small></a>
+        </div>
+      </div>
+      <div class="shot"><img src="app.png" alt="アプリの画面" onerror="this.parentNode.style.display='none'"></div>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <h2>お問い合わせ</h2>
+    <div class="contact-list">
+      <a class="btn tel" href="tel:0952378400" data-href="tel">☎ お電話 <span data-k="tel">0952-37-8400</span></a>
+      <a class="btn line" href="https://line.me/R/ti/p/@982kzlqs" data-href="line" target="_blank" rel="noopener">LINE公式アカウント <span data-k="lineId">@982kzlqs</span></a>
+      <a class="btn ghost" href="mailto:solar-maintenance@ark.ocn.ne.jp" data-href="mail">✉ メールで問い合わせる</a>
+    </div>
+    <p class="note">メール：<span data-k="mail">solar-maintenance@ark.ocn.ne.jp</span></p>
+  </div>
+</section>
+
+<section id="partner">
+  <div class="wrap">
+    <h2>業者さん募集</h2>
+    <p>太陽光・蓄電池・エコキュート・EV充電の工事や点検をされている、地元の業者さんを募集しています。</p>
+    <div class="btns" style="grid-template-columns:1fr">
+      <a class="btn todo" data-href="partner" aria-disabled="true">募集の詳しい内容・登録はこちら<small>準備中</small></a>
+    </div>
+  </div>
+</section>
+
+<section id="company">
+  <div class="wrap">
+    <h2>会社概要</h2>
+    <table class="info">
+      <tr><th>会社名</th><td data-k="company">株式会社新エネルギー整備事業センター</td></tr>
+      <tr><th>屋号</th><td data-k="brand">新エネ住宅設備サポート</td></tr>
+      <tr><th>所在地</th><td data-k="address">〒845-0033 佐賀県小城市三日月町樋口82-5</td></tr>
+      <tr><th>電話</th><td data-k="tel">0952-37-8400</td></tr>
+      <tr><th>事業内容</th><td>太陽光発電の点検・修理・撤去、蓄電池の導入、エコキュートの点検・水質検査、EV充電設備のご相談</td></tr>
+    </table>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p><a href="https://sites.google.com/view/ouchi-energy-shindan" data-href="privacy" target="_blank" rel="noopener">プライバシーポリシー</a></p>
+    <p>© <span id="yr">2026</span> <span data-k="brand">新エネ住宅設備サポート</span></p>
+  </div>
+</footer>
+
+<script>
+(function(){
+  document.querySelectorAll('[data-k]').forEach(el=>{ if(SITE[el.dataset.k]) el.textContent = SITE[el.dataset.k]; });
+  const telDigits = SITE.tel.replace(/[^0-9]/g,'');
+  const links = {
+    tel: 'tel:' + telDigits,
+    line: 'https://line.me/R/ti/p/' + SITE.lineId,
+    mail: 'mailto:' + SITE.mail,
+    privacy: SITE.privacyUrl,
+    appStore: SITE.appStoreUrl,
+    partner: SITE.partnerUrl
+  };
+  document.querySelectorAll('[data-href]').forEach(el=>{
+    const url = links[el.dataset.href];
+    if(!url) return;              // 空なら「準備中」のまま
+    el.href = url;
+    if(el.classList.contains('todo')){
+      el.classList.remove('todo'); el.classList.add('ghost'); el.removeAttribute('aria-disabled');
+      el.target = '_blank'; el.rel = 'noopener';
+      const s = el.querySelector('small'); if(s) s.remove();
+    }
+  });
+  document.getElementById('yr').textContent = new Date().getFullYear();
+})();
+</script>
+</body>
+</html>

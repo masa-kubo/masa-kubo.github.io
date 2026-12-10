@@ -58,7 +58,7 @@ header.top{background:var(--card);border-bottom:1px solid var(--line);position:s
 header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;height:56px}
 .logo{font-weight:700;font-size:17px;color:var(--ink);text-decoration:none;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .logo small{display:block;font-size:11px;font-weight:400;color:var(--sub);line-height:1.2}
-.top-tel{flex:none;background:var(--main);color:var(--main-ink);text-decoration:none;font-weight:700;
+.top-tel{flex:none;background:var(--line-green);color:#fff;text-decoration:none;font-weight:700;
   padding:6px 12px;border-radius:999px;font-size:15px}
 .hero{background:linear-gradient(160deg,var(--soft),var(--bg));padding:40px 0 32px}
 .hero .badge{display:inline-block;background:var(--accent);color:#2a1d00;font-weight:700;font-size:14px;
@@ -74,6 +74,10 @@ header.top .wrap{display:flex;align-items:center;justify-content:space-between;g
 .btn.ghost{background:var(--card);color:var(--main);border-color:var(--main)}
 .btn.todo{background:var(--card);color:var(--sub);border:2px dashed var(--line);cursor:default}
 .btn small{display:block;font-size:12px;font-weight:400}
+.btns.one{grid-template-columns:1fr}
+.btn.big{min-height:64px;font-size:20px;flex-direction:column;gap:0;line-height:1.4}
+.tel-small{margin:12px 0 0;font-size:15px;color:var(--sub)}
+.tel-small a{color:var(--main);font-weight:700}
 section{scroll-margin-top:60px;padding:36px 0;border-top:1px solid var(--line)}
 section h2{font-size:22px;margin:0 0 16px;display:flex;align-items:center;gap:10px}
 section h2::before{content:"";width:6px;height:24px;background:var(--main);border-radius:3px}
@@ -126,7 +130,7 @@ const SITE = {
 <header class="top">
   <div class="wrap">
     <a class="logo" href="#"><small>太陽光・蓄電池・エコキュート・EV充電</small><span data-k="brand">新エネ住宅設備サポート</span></a>
-    <a class="top-tel" href="tel:0952378400" data-href="tel">☎ 電話</a>
+    <a class="top-tel" href="https://line.me/R/ti/p/@982kzlqs" data-href="line" target="_blank" rel="noopener">LINEで相談</a>
   </div>
 </header>
 
@@ -136,12 +140,10 @@ const SITE = {
     <span class="badge">平成12年から太陽光発電・オール電化 26年<br>修理・点検 17年</span>
     <h1>おうちのエネルギーの「困った」をご相談ください。</h1>
     <p>「発電していない気がする」「お湯がぬるい」「卒FITのあと、どうしたらいい？」──まずはお気軽にお問い合わせください。</p>
-    <div class="btns">
-      <a class="btn tel" href="tel:0952378400" data-href="tel">☎ <span data-k="tel">0952-37-8400</span></a>
-      <a class="btn line" href="https://line.me/R/ti/p/@982kzlqs" data-href="line" target="_blank" rel="noopener">LINEで相談する</a>
+    <div class="btns one">
+      <a class="btn line big" href="https://line.me/R/ti/p/@982kzlqs" data-href="line" target="_blank" rel="noopener">LINEで相談する<small>24時間受付・いちばん早くお返事できます</small></a>
     </div>
-    <p class="note" style="margin:10px 0 0" data-k="hours">お電話の受付：10時〜17時（土日祝はお休み）</p>
-    <p class="note" style="margin:0" data-k="hours2">LINE・メールは24時間受け付けています。お返事は受付時間内にいたします。</p>
+    <p class="tel-small">お急ぎの方はお電話でも：<a href="tel:0952378400" data-href="tel"><span data-k="tel">0952-37-8400</span></a><br>（受付 10時〜17時・土日祝はお休み）<br><small>営業・勧誘のお電話はお断りしております。</small></p>
   </div>
 </div>
 
@@ -183,11 +185,11 @@ const SITE = {
   <div class="wrap">
     <h2>お問い合わせ</h2>
     <div class="contact-list">
-      <a class="btn tel" href="tel:0952378400" data-href="tel">☎ お電話 <span data-k="tel">0952-37-8400</span></a>
-      <a class="btn line" href="https://line.me/R/ti/p/@982kzlqs" data-href="line" target="_blank" rel="noopener">LINE公式アカウント <span data-k="lineId">@982kzlqs</span></a>
+      <a class="btn line big" href="https://line.me/R/ti/p/@982kzlqs" data-href="line" target="_blank" rel="noopener">LINEで相談する（おすすめ）<small>公式アカウント <span data-k="lineId">@982kzlqs</span></small></a>
       <a class="btn ghost" href="mailto:solar-maintenance@ark.ocn.ne.jp" data-href="mail">✉ メールで問い合わせる</a>
     </div>
-    <p class="note"><span data-k="hours">お電話の受付：10時〜17時（土日祝はお休み）</span><br><span data-k="hours2">LINE・メールは24時間受け付けています。お返事は受付時間内にいたします。</span></p>
+    <p class="note"><span data-k="hours2">LINE・メールは24時間受け付けています。お返事は受付時間内にいたします。</span></p>
+    <p class="tel-small">お急ぎの方はお電話でも：<a href="tel:0952378400" data-href="tel"><span data-k="tel">0952-37-8400</span></a><br><span data-k="hours">お電話の受付：10時〜17時（土日祝はお休み）</span><br><small>営業・勧誘のお電話はお断りしております。</small></p>
     <p class="note">メール：<span data-k="mail">solar-maintenance@ark.ocn.ne.jp</span></p>
   </div>
 </section>

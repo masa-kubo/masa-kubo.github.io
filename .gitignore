@@ -6,3 +6,9 @@
 !robots.txt
 !sitemap.xml
 !google12ef8255b6b42584.html
+!style.css
+!column/
+!column/*.html
+!img/
+!img/*.jpg
+!img/*.svg

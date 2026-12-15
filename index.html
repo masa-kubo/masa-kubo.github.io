@@ -35,73 +35,7 @@
   "sameAs": ["https://line.me/R/ti/p/@982kzlqs", "https://apps.apple.com/jp/app/id6824495352", "https://x.com/ouchi_energy"]
 }
 </script>
-<style>
-:root{
-  --bg:#f7f9f7; --card:#ffffff; --ink:#1d2a24; --sub:#4f5f57; --line:#dde5df;
-  --main:#1f7a4d; --main-ink:#ffffff; --accent:#f2a516; --line-green:#06c755;
-  --soft:#e8f3ec;
-}
-@media (prefers-color-scheme: dark){
-  :root:not([data-theme="light"]){
-    --bg:#121815; --card:#1b231f; --ink:#e8efe9; --sub:#a9b8af; --line:#2c3832;
-    --main:#3aa874; --main-ink:#0d1410; --soft:#1f2e26;
-  }
-}
-*{box-sizing:border-box}
-html{-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--bg);color:var(--ink);
-  font-family:"Hiragino Kaku Gothic ProN","Hiragino Sans","Noto Sans JP",Meiryo,sans-serif;
-  font-size:17px;line-height:1.8}
-a{color:var(--main)}
-.wrap{max-width:880px;margin:0 auto;padding:0 16px}
-header.top{background:var(--card);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:10}
-header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;height:56px}
-.logo{font-weight:700;font-size:17px;color:var(--ink);text-decoration:none;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.logo small{display:block;font-size:11px;font-weight:400;color:var(--sub);line-height:1.2}
-.top-tel{flex:none;background:var(--line-green);color:#fff;text-decoration:none;font-weight:700;
-  padding:6px 12px;border-radius:999px;font-size:15px}
-.hero{background:linear-gradient(160deg,var(--soft),var(--bg));padding:40px 0 32px}
-.hero .badge{display:inline-block;background:var(--accent);color:#2a1d00;font-weight:700;font-size:14px;
-  padding:2px 12px;border-radius:12px}
-.hero h1{font-size:24px;line-height:1.45;margin:12px 0 8px}
-.hero p{color:var(--sub);margin:0 0 20px}
-.btns{display:grid;gap:10px}
-@media(min-width:560px){.btns{grid-template-columns:1fr 1fr}}
-.btn{display:flex;align-items:center;justify-content:center;gap:8px;min-height:56px;border-radius:12px;
-  font-weight:700;font-size:18px;text-decoration:none;border:2px solid transparent;text-align:center;padding:8px 12px}
-.btn.tel{background:var(--main);color:var(--main-ink)}
-.btn.line{background:var(--line-green);color:#fff}
-.btn.ghost{background:var(--card);color:var(--main);border-color:var(--main)}
-.btn.todo{background:var(--card);color:var(--sub);border:2px dashed var(--line);cursor:default}
-.btn small{display:block;font-size:12px;font-weight:400}
-.btns.one{grid-template-columns:1fr}
-.btn.big{min-height:64px;font-size:20px;flex-direction:column;gap:0;line-height:1.4}
-.tel-small{margin:12px 0 0;font-size:15px;color:var(--sub)}
-.tel-small a{color:var(--main);font-weight:700}
-section{scroll-margin-top:60px;padding:36px 0;border-top:1px solid var(--line)}
-section h2{font-size:22px;margin:0 0 16px;display:flex;align-items:center;gap:10px}
-section h2::before{content:"";width:6px;height:24px;background:var(--main);border-radius:3px}
-.cards{display:grid;gap:12px}
-@media(min-width:560px){.cards{grid-template-columns:1fr 1fr}}
-.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px}
-.card h3{margin:0 0 4px;font-size:18px}
-.card p{margin:0;color:var(--sub);font-size:15px}
-.icon{font-size:26px;line-height:1}
-.app{display:grid;gap:16px;align-items:center}
-@media(min-width:640px){.app{grid-template-columns:1.3fr 1fr}}
-.app ul{margin:8px 0 0;padding-left:1.2em;color:var(--sub);font-size:15px}
-.shot{background:var(--card);border:1px solid var(--line);border-radius:28px;padding:10px;max-width:240px;margin:0 auto}
-.shot img{display:block;width:100%;border-radius:20px}
-.note{font-size:13px;color:var(--sub)}
-.todo-tag{display:inline-block;font-size:12px;background:#fff3cd;color:#6b4d00;border-radius:6px;padding:0 6px;margin-left:4px}
-table.info{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;font-size:15px}
-table.info th,table.info td{padding:12px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
-table.info th{width:32%;color:var(--sub);font-weight:400;background:var(--soft)}
-table.info tr:last-child th,table.info tr:last-child td{border-bottom:none}
-.contact-list{display:grid;gap:10px}
-footer{padding:24px 0 40px;border-top:1px solid var(--line);font-size:13px;color:var(--sub);text-align:center}
-footer a{margin:0 8px}
-</style>
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
 
@@ -147,6 +81,13 @@ const SITE = {
   </div>
 </div>
 
+<section id="komatta">
+  <div class="wrap">
+    <h2>困りごとから探す</h2>
+    <div class="cards"><a class="card pic" href="column/kaminari.html"><img src="img/burn.jpg" alt="" loading="lazy"><h3>雷のあと、パワコンやエコキュートが止まったら</h3><p>近くに落ちただけでも、止まることがあります。</p></a><a class="card pic" href="column/pawakon-error.html"><img src="img/error.jpg" alt="" loading="lazy"><h3>パワコンにエラーが出たら、最初にすること</h3><p>番号をメモ。説明書を見る。直らなければ業者さんへ。</p></a><a class="card pic" href="column/ecocute-oyu.html"><img src="img/z-ecocute.svg" alt="" loading="lazy"><h3>エコキュートのお湯が出ない時に、確かめること</h3><p>凍結・断水・停電・エラー。順番に見ていきます。</p></a><a class="card pic" href="column/tenken.html"><img src="img/z-tenken.svg" alt="" loading="lazy"><h3>太陽光の点検は、いつ、何をすればいい？</h3><p>専門家は1年目・5年目・そのあと4年ごと。ふだんは月1回、見るだけ。</p></a><a class="card pic" href="column/taifu-yuki.html"><img src="img/z-taifu.svg" alt="" loading="lazy"><h3>台風・大雪・地震のあと、太陽光パネルにさわらないで</h3><p>こわれていても、発電しています。</p></a><a class="card pic" href="column/yane.html"><img src="img/nest.jpg" alt="" loading="lazy"><h3>屋根の上で、実際に見つかったもの</h3><p>ふちの変色、鳥の巣、焼けた跡。現場の写真です。</p></a></div>
+  </div>
+</section>
+
 <section id="service">
   <div class="wrap">
     <h2>できること</h2>
@@ -156,6 +97,14 @@ const SITE = {
       <div class="card"><div class="icon">♨️</div><h3>エコキュート</h3><p>お湯が出ない・ぬるい・勢いが弱い時の点検。井戸水をお使いの方の水質検査も。</p></div>
       <div class="card"><div class="icon">🚗</div><h3>EV充電</h3><p>電気自動車をご自宅で充電するための200Vコンセント工事のご相談。</p></div>
     </div>
+  </div>
+</section>
+
+<section id="genba">
+  <div class="wrap">
+    <h2>現場の写真</h2>
+    <p>どれも、当社が現場で撮った写真です。</p>
+    <div class="ph"><figure><img src="img/burn.jpg" alt="雷の被害とみられるパネルの裏側" width="1200" loading="lazy"><figcaption>雷の被害とみられるパネルの裏側</figcaption></figure><figure><img src="img/newpanel.jpg" alt="交換が終わったあとのパネル" width="1200" loading="lazy"><figcaption>交換が終わったあとのパネル</figcaption></figure><figure><img src="img/nest.jpg" alt="パネルの下の鳥の巣" width="1200" loading="lazy"><figcaption>パネルの下の鳥の巣</figcaption></figure><figure><img src="img/edge.jpg" alt="パネルのふちの変色" width="1200" loading="lazy"><figcaption>パネルのふちの変色</figcaption></figure></div>
   </div>
 </section>
 
@@ -178,6 +127,29 @@ const SITE = {
       </div>
       <div class="shot"><img src="app.png" alt="アプリの画面" onerror="this.parentNode.style.display='none'"></div>
     </div>
+  </div>
+</section>
+
+<section id="flow">
+  <div class="wrap">
+    <h2>ご相談の流れ</h2>
+    <ol class="flow">
+      <li><b>LINEで送る</b><br>困っていることと、表示や機器の写真を送ってください。</li>
+      <li><b>様子をうかがう</b><br>いつからか、雷や停電がなかったかなどをお聞きします。</li>
+      <li><b>次にすることをお伝えする</b><br>様子を見てよいか、点検したほうがよいかをお返事します。</li>
+      <li><b>点検や工事が必要な時</b><br>先に内容と金額をお見せします。決めるのは、それからで大丈夫です。</li>
+    </ol>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <h2>よくある質問</h2>
+    <details><summary>ほかの会社で設置した太陽光でも相談できますか</summary><p>はい、ご相談ください。メーカーと型番がわかる写真があると助かります。保証が残っていることもあるので、保証書も確かめてみてください。</p></details>
+    <details><summary>相談だけでもいいですか</summary><p>はい。「これって故障？」だけでも大丈夫です。</p></details>
+    <details><summary>エラーの番号の意味を教えてもらえますか</summary><p>メーカーと機種で意味がちがいます。番号と、型番のシールの写真を一緒に送ってください。</p></details>
+    <details><summary>雷で壊れたかもしれません。保険は使えますか</summary><p>ご契約によっては、火災保険の対象になることがあります。決めるのは保険会社なので、修理や交換の前に、保険会社か代理店に確認してください。くわしくは<a href="column/kaminari.html">こちら</a>。</p></details>
+    <details><summary>アプリはAndroidでも使えますか</summary><p>いまはiPhoneだけです。Android版は準備中です。</p></details>
   </div>
 </section>
 
@@ -220,7 +192,7 @@ const SITE = {
 
 <footer>
   <div class="wrap">
-    <p><a href="https://sites.google.com/view/ouchi-energy-shindan" data-href="privacy" target="_blank" rel="noopener">プライバシーポリシー</a></p>
+    <p><a href="column/">困った時の読みもの</a><a href="https://sites.google.com/view/ouchi-energy-shindan" data-href="privacy" target="_blank" rel="noopener">プライバシーポリシー</a></p>
     <p>© <span id="yr">2026</span> <span data-k="brand">新エネ住宅設備サポート</span></p>
   </div>
 </footer>
